@@ -38,6 +38,10 @@ We use model-implied volatility to proxy for property risk perceptions in the co
 ## Projects in Advanced Stages
 
 {{< paper
+  title="When Does Rezoning Lead to New Construction?"
+>}}{{< /paper >}}
+
+{{< paper
   title="Universal Scaling Laws of Public Corporations: Analysis Across Countries, Sectors, and Epochs"
   coauthors="[Akos Horvath](https://www.federalreserve.gov/econres/akos-horvath.htm)"
 >}}{{< /paper >}}
